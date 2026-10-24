@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>像素机甲对战 - Pixel Mech Battle</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="game-wrap">
+    <h1 class="title">PIXEL MECH BATTLE</h1>
+
+    <!-- HUD: 血量条与玩家信息 -->
+    <div class="hud">
+      <div class="player p1">
+        <div class="name">P1 · RED MECH</div>
+        <div class="hp-bar"><div class="hp-fill" id="hp1"></div></div>
+      </div>
+      <div class="vs">VS</div>
+      <div class="player p2">
+        <div class="name">P2 · BLUE MECH</div>
+        <div class="hp-bar"><div class="hp-fill" id="hp2"></div></div>
+      </div>
+    </div>
+
+    <!-- 游戏画布 -->
+    <canvas id="game" width="960" height="540"></canvas>
+
+    <!-- 操作提示 -->
+    <div class="controls">
+      <div class="ctrl p1">
+        <span class="k">A / D</span> 移动 &nbsp;
+        <span class="k">W</span> 跳跃 &nbsp;
+        <span class="k">J</span> 攻击 &nbsp;
+        <span class="k">K</span> 防御
+      </div>
+      <div class="ctrl p2">
+        <span class="k">← / →</span> 移动 &nbsp;
+        <span class="k">↑</span> 跳跃 &nbsp;
+        <span class="k">1</span> 攻击 &nbsp;
+        <span class="k">2</span> 防御
+      </div>
+    </div>
+    <div class="hint">按 <span class="k">R</span> 重新开始 &nbsp;·&nbsp; 按 <span class="k">空格</span> 开始 / 暂停</div>
+
+    <!-- 开始 / 结束 遮罩 -->
+    <div class="overlay" id="overlay">
+      <div class="panel">
+        <div class="big-title" id="overlayTitle">PIXEL MECH BATTLE</div>
+        <div class="sub" id="overlaySub">两位机甲驾驶员，准备战斗！</div>
+        <button class="btn" id="startBtn">开始战斗</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
